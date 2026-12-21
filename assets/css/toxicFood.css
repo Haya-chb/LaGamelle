@@ -1,0 +1,104 @@
+ /* ---   --- */
+
+.flexColumn{
+    display: flex;
+    flex-direction: column;
+}
+
+.flexRow{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    
+}
+
+.border{
+    border: var(--bordure);
+    border-radius : var(--radius-s);
+}
+
+
+ /* ---       --- */
+
+
+h1 {
+    font-size: var(--fs-h1);
+}
+
+.intro{
+    max-width: 800px;
+    font-size: var(--fs-m);
+    margin-bottom: var(--space-l)
+}
+
+form{
+    gap: var(--space-s) var(--space-l);
+    
+}
+
+.searchBar {
+    height: 40px;
+    width: 350px;
+    padding : var(--space-xs) 
+}
+
+fieldset{
+    border: none;
+    gap: var(--space-xs);
+}
+
+.radio{
+   
+    background-color: var(--blanc-pur);
+    width: fit-content;
+    border-radius: var(--radius-s);
+    height: max-content;
+}
+
+.labelRadio {
+    display: block;
+    padding: var(--space-xs) var(--space-xs);
+}
+
+.buttonRadio {
+    display: none;  
+}
+
+.radio:has(.buttonRadio:checked){
+   background-color: var(--brun);
+   color: var(--creme);
+}
+
+select{
+    background-color: var(--blanc-pur);
+    padding: var(--space-xs) var(--space-xs);
+    width: fit-content;
+    font-size: var(--fs-xs); 
+}
+
+.resetButton{
+    background-color: var(--creme);
+    border: none;
+    text-decoration: underline;
+    text-decoration-thickness: 1.5px ;
+    
+
+}
+
+
+
+
+
+ /* ---   --- */
+
+.info{
+    width: 300px;
+}
+.card-white {
+    background-color: var(--blanc-pur);
+}
+
+.ingredient-container {
+    gap: var(--space-s);
+}
+
