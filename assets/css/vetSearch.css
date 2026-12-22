@@ -1,0 +1,80 @@
+.flexRow{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    
+}
+.flexColumn{
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-s);
+}
+
+.border{
+    border: var(--bordure);
+    border-radius : var(--radius-s);
+}
+
+h1{
+    font-size: var(--fs-h1);
+}
+
+h3{
+    font-size: var(--fs-xl);
+}
+
+
+form{
+    align-items:last baseline;  
+}
+
+.searchBar {
+    height: 40px;
+    padding : var(--space-xs);
+   
+}
+
+.leftSearchBar {
+     border-radius : var(--radius-s) 0% 0% var(--radius-s);
+     flex : 2;
+}
+
+.rightSearchBar{
+    border-radius : 0% var(--radius-s) var(--radius-s) 0%;
+    flex: 2;
+}
+
+button{
+    flex:0.2
+}
+
+button, .link{
+    background-color: var(--brun);
+    padding: 12px var(--space-s);
+    margin : var(--space-xs);
+    height: fit-content;
+    border: none;
+    border-radius: var(--radius-s);
+    color: var(--creme);
+    width:fit-content;
+    
+}
+
+.link{
+    padding:var(--space-xs) var(--space-s);
+    text-decoration: none;
+    margin: 0%;
+}
+
+.cardContainer{
+    gap:var(--space-s);
+    
+}
+
+.card{
+    background-color: var(--blanc-pur);
+    padding: var(--space-m);
+    gap: var(--space-l);
+    max-width: 500px;
+    
+}

@@ -4,14 +4,12 @@ require_once __DIR__ . '/../modeles/Veterinaire.php';
 class VeterinaireController
 {
     // Liste des vétérinaires + recherche
-    public function index(): void
+    public function getVeterinaires(): array
     {
         $nom   = $_GET['name'] ?? null;
         $ville = $_GET['city'] ?? null;
-
-        $veterinaires = Veterinaire::getAll($nom, $ville);
-
-        require __DIR__ . '/../vues/VeterinaireView.php';
+        
+       return Veterinaire::getAll($nom, $ville);
     }
 
     // Fiche d'un vétérinaire
